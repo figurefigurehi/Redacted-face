@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "facecensor",
+  "version": "1.0.0",
+  "name": "Face Censor",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.facecensor.FaceCensor"],
+    "modmenu": ["dev.facecensor.Menu"]
+  },
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*", "modmenu": "*" }
+}
